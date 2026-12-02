@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Build & Release artifacts (distributed via GitHub Releases)
+build/
+dist/
+*.spec
+*.deb
+*.exe
+*.zip
+
+# Local runtime config & verification outputs (may contain personal data/screenshots)
+config.json
+verification/
+.wine-prefix/
+*.log
